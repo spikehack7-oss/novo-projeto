@@ -1,0 +1,30 @@
+# Oráculo Visual — continuidade em 15/12/2026
+
+## Auditoria e ambiente
+
+A main do GitHub em 903018d foi a base. Foram revisados README.md, index.html, styles.css, script.js e os dois documentos e mapa SVG em docs/referencia/. São 11 seções e rodapé, com HTML estático, ilustrações CSS, fontes externas com alternativas locais, galeria JavaScript e FAQ nativo. Não há build. Duas pastas anteriores tinham .openai e dist sem commit e uma terceira estava em master, sem remoto configurado. Foram preservadas. O teste usou clone limpo, Chrome e Playwright já instalados.
+
+## Busca de materiais e integração pendente
+
+A busca no repositório, nas pastas locais acessíveis e nos anexos encontrou HTML anterior e um ZIP com index.html. A captura de aula sobre mockups não contém as artes da coleção. A Biblioteca de conversas anteriores não estava disponível diretamente.
+
+Faltam os três mockups e a capa com nomes conhecidos.
+
+- Mockup_Oraculo_Visual_Oferta_Completa.webp
+- Mockup_Oraculo_Visual_Guia.webp
+- Mockup_Oraculo_Visual_Pacote_Quadrado.webp
+- Capa_A_Sabedoria_das_52_Cartas.jpg
+
+Também faltam as capas de O Código das 52 Cartas, Meu Diário das Cartas, Quando a Leitura Trava e Da Tiragem à Primeira Consulta, além das dez prévias autorizadas. Não há nomes confirmados para esses arquivos. As etapas de organização e integração aguardam originais. As ilustrações existentes foram preservadas.
+
+## Testes e correções
+
+Chrome local com capturas integrais em 390 × 900, 820 × 900 e 1440 × 900. O CSS cortava o livro azul na abertura do celular e na coleção em telas menores. A galeria parava em 8 de 10 no tablet e desktop. Em styles.css (259baf8), os livros passaram a usar a largura da coluna para centralização e escala. O espaço lateral do carrossel passou a considerar a largura de cada cartão.
+
+Nas três larguras, após a correção, os livros ficaram dentro das colunas e a largura do documento coincidiu com a janela. O botão avançou ao segundo item, a seta esquerda voltou ao primeiro e a direita alcançou 10 de 10 com movimento reduzido. Todos os destinos internos existem. O botão da abertura levou a #planos. As 13 perguntas abriram e fecharam. Os 12 blocos e os planos Essencial (R$ 27,90, dois PDFs) e Completo (R$ 37,90, cinco PDFs) permanecem. Ambos os botões de compra estão desabilitados.
+
+Arquivos alterados nesta rodada incluem styles.css, README.md e este relatório. O envio usou a conexão GitHub após o Git local aguardar autenticação. Nenhum segredo ou PDF foi incluído. Sem publicação, alteração no Lovable ou configuração de pagamentos.
+
+## Próxima tarefa
+
+Obter os originais e prévias para divulgação, organizar cópias em assets e integrar primeiro abertura e coleção. Revalidar as três larguras após a troca e conferir toque em aparelho físico, reprodução automática em tempo real e outros navegadores. Checkout, entrega e garantia aguardam dados oficiais.
