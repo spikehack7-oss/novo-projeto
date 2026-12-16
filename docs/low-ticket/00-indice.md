@@ -8,7 +8,7 @@ Registro de estudo em 15/12/2026. Índice consultado; conteúdo integral das aul
 | 2 | Mineração e seleção | Índice consultado |
 | 3 | Modelagem por adjacência | Índice consultado |
 | 4 | Criação do produto | Índice consultado |
-| 5 | Página de vendas e checkout | Aula 1: prompts e fluxo operacional analisados por imagens; Aula 2: mapa e quatro blocos de instruções analisados; Aula 3 pendente |
+| 5 | Página de vendas e checkout | Aula 1: prompts e fluxo operacional analisados por imagens; Aula 2: mapa e quatro blocos de instruções analisados; Aula 3: fluxo de cadastro, checkout e testes analisado por imagens |
 | 6 | Criativos | Orientação geral consultada |
 | 7 | Facebook Ads | Índice consultado |
 | 8 | Rastreamento e publicação | Índice consultado |
@@ -46,3 +46,11 @@ Reaproveitar os materiais existentes após auditoria, evitando regeneração des
 ### Direção visual complementar — referências da aula 2
 
 A captura ampliada confirma três composições: guia principal em perspectiva com cinco páginas reais distribuídas atrás; complementos em caixas tridimensionais individuais; composição conjunta com guia central, páginas ao fundo e complementos em primeiro plano. Aplicar essa hierarquia à identidade mística do Oráculo Visual, sem copiar a estética do produto de exemplo. Auditar mockups existentes antes de gerar novos. Não publicar a imagem privada de referência no repositório público.
+
+### Aula 3 — Cadastro, checkout e entrega
+
+O curso admite plataformas alternativas à Hotmart. Para Oráculo Visual, aplicar o fluxo na Cakto: auditar cadastro, nomes, descrições, capas, preços e PDFs; configurar acesso e entrega por oferta; conferir meios de pagamento e dados apresentados ao comprador; gerar links distintos para os planos de R$ 27,90 e R$ 37,90; mapear todos os CTAs ao plano correto e eliminar links antigos. Publicar somente após revisão da página e testar desktop e celular, percurso até checkout, preço, produto e entrega. Realizar compra-teste quando permitido pela plataforma, sem efetuar cobrança real sem autorização. Validar acesso e download dos materiais. Não iniciar divulgação antes da validação do funil. GitHub permanece fonte oficial e Lovable preview. Não presumir menus específicos da Cakto sem inspeção.
+
+## Estado do estudo do módulo 5
+
+As três aulas foram analisadas a partir das capturas fornecidas: copy, mockups e checkout. Estudo documental concluído para os materiais recebidos; não equivale à conclusão operacional do site, checkout ou entrega. Work e Codex devem auditar o estado real e executar apenas pendências, com evidências de aceite por etapa.
