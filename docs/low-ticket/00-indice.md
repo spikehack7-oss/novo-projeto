@@ -8,7 +8,7 @@ Registro de estudo em 15/12/2026. Índice consultado; conteúdo integral das aul
 | 2 | Mineração e seleção | Índice consultado |
 | 3 | Modelagem por adjacência | Índice consultado |
 | 4 | Criação do produto | Índice consultado |
-| 5 | Página de vendas e checkout | Aula 1: prompts e fluxo operacional analisados por imagens; aulas 2 e 3 pendentes |
+| 5 | Página de vendas e checkout | Aula 1: prompts e fluxo operacional analisados por imagens; Aula 2: mapa operacional analisado, prompts aguardam imagens legíveis; Aula 3 pendente |
 | 6 | Criativos | Orientação geral consultada |
 | 7 | Facebook Ads | Índice consultado |
 | 8 | Rastreamento e publicação | Índice consultado |
@@ -34,3 +34,7 @@ Fonte de estudo: captura da aula 1 do módulo 5, recebida em 15/12/2026. Registr
 ### Critérios de aceite e sequência de execução
 
 Complemento a partir de três capturas do mapa da aula 1. Para o nosso projeto, usar o modelo Lovable já identificado como referência, sem editar o original nem reconstruir desnecessariamente a página. Antes de implementar, conferir a copy aprovada quanto a nome, promessa, problema, solução, conteúdo, benefícios, planos, preços, bônus, garantia real, FAQ e CTAs. Não inventar condições comerciais. Verificar ausência de referências ao produto anterior e não inserir texto em áreas originalmente sem texto. Após implementação, comparar com a copy aprovada e testar leitura em desktop e celular. Só então avançar para mockups e imagens; configurar e testar os links Cakto na etapa seguinte. Cada etapa deve ter evidência de conclusão antes de avançar. Não marcar nenhuma implementação como concluída apenas por ter estudado a aula. A adaptação GitHub como fonte oficial e Lovable como preview substitui o fluxo de edição direta do modelo apresentado no curso.
+
+### Aula 2 — Mockups e carrossel: aplicação ao Oráculo Visual
+
+Usar capas e páginas reais dos PDFs, mantendo a identidade editorial. Preparar mockup principal com cinco páginas internas, mockups individuais dos materiais complementares e composição comercial com o produto principal em destaque. Adaptar a quantidade de itens à oferta real de cinco materiais, sem inventar bônus. Selecionar páginas internas representativas para o carrossel e preservar sua legibilidade. O mapa indica seleção de capa mais 12 páginas para impressão e 10 páginas para carrossel, com a capa numerada como primeira página no Canva; confirmar adequação ao produto antes de aplicar. Substituir somente os recursos visuais necessários e verificar desktop e celular. Não marcar a implementação como concluída. Fonte: capturas do mapa e referências da aula 2; textos pequenos dos prompts ainda não legíveis com segurança, aguardando capturas ampliadas.
