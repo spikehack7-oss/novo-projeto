@@ -1,3 +1,20 @@
+// Repassa apenas os campos de atribuição aceitos pela Cakto.
+function aplicarOrigemCakto() {
+  const entrada = new URLSearchParams(window.location.search);
+  const campos = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "src", "sck"];
+  for (const link of document.querySelectorAll("a.checkout-button[href]")) {
+    const destino = new URL(link.href);
+    if (destino.origin !== "https://pay.cakto.com.br") continue;
+    for (const campo of campos) {
+      const valor = entrada.get(campo);
+      if (valor && valor.trim()) destino.searchParams.set(campo, valor);
+    }
+    link.href = destino.href;
+  }
+}
+aplicarOrigemCakto();
+
+
 // Posição do arquivo, contando a capa como página 1.
 const samples = [
   "Guia · Primeiros passos",

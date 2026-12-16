@@ -22,3 +22,11 @@ Abra `index.html` em um navegador ou use um servidor estático local. O site nã
 O Sites hospeda a página na raiz e em [colecao](https://ooraculovisual.halesesame8.chatgpt.site/colecao/). Manter os dois endereços sincronizados ao publicar revisões.
 
 A validação do rastreamento e da jornada da cliente precede a divulgação.
+
+## Origem das vendas
+
+Use o endereço da página com parâmetros de campanha, por exemplo `?utm_source=instagram&utm_medium=organic&utm_campaign=oraculo_visual&utm_content=bio`. Use identificadores de campanha sem dados pessoais.
+
+Os dois botões repassam utm_source, utm_medium, utm_campaign, utm_content, utm_term, src e sck da URL atual para a Cakto. Sem parâmetros, os links continuam diretos. O site não grava a origem para visitas futuras. Para auditar a atribuição após uma compra, consulte os detalhes da venda e o painel Analytics → UTM Pro da Cakto.
+
+[Guia da Cakto](https://ajuda.cakto.com.br/pt-br/articles/54-como-usar-utm-e-src-no-link-do-checkout)

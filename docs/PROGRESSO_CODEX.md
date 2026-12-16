@@ -1,3 +1,15 @@
+## Missão 5 · 16/12/2026
+
+O painel Analytics → UTM Pro está incluído na conta. Os dois produtos têm a página principal cadastrada em Links. Não há pixels da Meta ou TikTok cadastrados nem integração de gastos do Meta Ads nesta verificação.
+
+Corrigimos a perda das UTMs na raiz e em /colecao/. Os 12 casos locais passaram e os links dos dois checkouts receberam os cinco campos UTM, src e sck na navegação publicada. A campanha ov_validacao e a visita ov_teste_isolado são testes, não tráfego comercial.
+
+O UTM Pro de cada produto registrou um acesso em ov_validacao. O Essencial registrou também um acesso em ov_teste_isolado. Conferido no período de sete dias. Por escolha do responsável, a página apenas repassa parâmetros e não instala o script opcional de retenção por 90 dias.
+
+Não houve compra. A atribuição de receita precisa ser conferida nos detalhes de uma venda autorizada. Nenhum serviço pago contratado.
+
+---
+
 ## Missão 4 · 16/12/2026
 
 A [página revisada](https://ooraculovisual.halesesame8.chatgpt.site/) substitui a versão anterior na raiz. O endereço /colecao/ continua disponível. Os dois botões usam os links principais confirmados no painel da Cakto. Os checkouts exibiram Guia e Dicionário Visual por R$ 27,90 e Coleção Completa por R$ 37,90. Não foi realizada compra.
