@@ -4,7 +4,7 @@ Registro de estudo em 15/12/2026. Índice consultado; conteúdo integral das aul
 
 | Etapa | Tema | Estado |
 |---|---|---|
-| 1 | Concepção de oferta | Aula 1: fundamentos analisados por capturas; blocos pequenos e exercício pendentes; demais aulas pendentes |
+| 1 | Concepção de oferta | Aula 1: fundamentos e três blocos conceituais analisados; síntese amarela isolada e exercício pendentes; demais aulas pendentes |
 | 2 | Mineração e seleção | Índice consultado |
 | 3 | Modelagem por adjacência | Índice consultado |
 | 4 | Criação do produto | Índice consultado |
@@ -58,3 +58,7 @@ As três aulas foram analisadas a partir das capturas fornecidas: copy, mockups 
 ## Módulo 1 — Aula 1: concepção de oferta
 
 Distinguir concepção (decisão estratégica), produto (entrega utilizável) e oferta (apresentação comercial). Antes de produzir, definir persona, situação, dor, desejo, pensamento interno, resultado pretendido, mecanismo e formato. Avaliar se a solução responde a uma situação reconhecível. Na entrega, conferir conteúdo, estrutura, visual, experiência, acesso e qualidade. Na oferta, alinhar nome, promessa responsável, benefícios, complementos, preço, condições, garantia real, prova e CTA. Modelar pela lógica da necessidade e solução, não pela clonagem superficial ou aumento indiscriminado de bônus. Copy e tráfego não corrigem uma base inadequada. Aplicação proposta ao Oráculo Visual: iniciantes com dificuldade de interpretar e combinar cartas, buscando autonomia; método visual e prático com 52 cartas comuns; materiais e planos já definidos. Validar essas hipóteses com público e evidências antes de tratá-las como fatos. Fonte: cinco capturas da aula 1; primeira e terceira com texto pequeno insuficientemente legível, fundamentos extraídos das demais. Exercício Router CNC ainda pendente. Não reproduzir materiais privados.
+
+### Aula 1 — Complemento dos blocos conceituais
+
+As capturas ampliadas confirmam nove campos da concepção: nicho, subnicho, persona, dor, desejo, pensamento interno, resultado final, mecanismo e formato. Para novos produtos, documentar esses campos antes de produzir. Na entrega, avaliar conteúdo, visual, experiência de uso e acesso. Na proposta comercial, alinhar promessa, nome, produto e complementos, benefícios, bônus, valor, preço, garantia, condições, copy e CTA. Aplicação inicial ao Oráculo Visual: nicho esoterismo, subnicho cartomancia com baralho comum; demais hipóteses de público e solução conforme registro anterior, sujeitas a validação. Sequência operacional: analisar, planejar, construir, alinhar oferta e testar hipótese explícita. A captura ampliada do mapa sobre clonagem confirma os princípios já registrados. O pequeno quadro amarelo isolado não foi reenviado; exercício ainda pendente. Registro próprio, sem transcrição privada.
