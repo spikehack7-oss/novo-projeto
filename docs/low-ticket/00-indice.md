@@ -8,7 +8,7 @@ Registro de estudo em 15/12/2026. Índice consultado; conteúdo integral das aul
 | 2 | Mineração e seleção | Índice consultado |
 | 3 | Modelagem por adjacência | Índice consultado |
 | 4 | Criação do produto | Índice consultado |
-| 5 | Página de vendas e checkout | Aula 1: prompts e fluxo operacional analisados por imagens; Aula 2: mapa operacional analisado, prompts aguardam imagens legíveis; Aula 3 pendente |
+| 5 | Página de vendas e checkout | Aula 1: prompts e fluxo operacional analisados por imagens; Aula 2: mapa e quatro blocos de instruções analisados; Aula 3 pendente |
 | 6 | Criativos | Orientação geral consultada |
 | 7 | Facebook Ads | Índice consultado |
 | 8 | Rastreamento e publicação | Índice consultado |
@@ -37,4 +37,8 @@ Complemento a partir de três capturas do mapa da aula 1. Para o nosso projeto, 
 
 ### Aula 2 — Mockups e carrossel: aplicação ao Oráculo Visual
 
-Usar capas e páginas reais dos PDFs, mantendo a identidade editorial. Preparar mockup principal com cinco páginas internas, mockups individuais dos materiais complementares e composição comercial com o produto principal em destaque. Adaptar a quantidade de itens à oferta real de cinco materiais, sem inventar bônus. Selecionar páginas internas representativas para o carrossel e preservar sua legibilidade. O mapa indica seleção de capa mais 12 páginas para impressão e 10 páginas para carrossel, com a capa numerada como primeira página no Canva; confirmar adequação ao produto antes de aplicar. Substituir somente os recursos visuais necessários e verificar desktop e celular. Não marcar a implementação como concluída. Fonte: capturas do mapa e referências da aula 2; textos pequenos dos prompts ainda não legíveis com segurança, aguardando capturas ampliadas.
+Usar capas e páginas reais dos PDFs, mantendo a identidade editorial. Preparar mockup principal com cinco páginas internas, mockups individuais dos materiais complementares e composição comercial com o produto principal em destaque. Adaptar a quantidade de itens à oferta real de cinco materiais, sem inventar bônus. Selecionar páginas internas representativas para o carrossel e preservar sua legibilidade. O mapa indica seleção de capa mais 12 páginas para impressão e 10 páginas para carrossel, com a capa numerada como primeira página no Canva; confirmar adequação ao produto antes de aplicar. Substituir somente os recursos visuais necessários e verificar desktop e celular. Não marcar a implementação como concluída. Fonte: capturas do mapa e referências da aula 2; prompts posteriormente conferidos em capturas ampliadas.
+
+### Aula 2 — Critérios adicionais de produção e aceite
+
+Reaproveitar os materiais existentes após auditoria, evitando regeneração desnecessária. Usar referências apenas para composição e estilo, não copiar nomes ou conteúdo de outros produtos. Conferir nomes aprovados dos complementos antes de gerar cada mockup separado. Usar fundo branco no mockup principal conforme referência da aula, avaliando compatibilidade com a identidade do site. Selecionar páginas por relevância comercial, reconhecimento pelo público e demonstração de utilidade, não aleatoriamente. Registrar duas sequências com a numeração real do Canva (capa = 1): capa + 12 internas para impressão e 10 páginas para carrossel. Não inventar números antes de inspecionar os PDFs. No carrossel, substituir as dez imagens pela seleção aprovada, preservar enquadramento integral sem cortes, conferir ordem e quantidade, testar desktop e celular. Adaptar a quantidade de complementos à oferta real do Oráculo Visual. Estudo da aula 2 concluído com as capturas fornecidas; execução e validação dos ativos ainda não verificadas.
