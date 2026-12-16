@@ -17,6 +17,14 @@ Recuperadas da Biblioteca do ChatGPT e abertas para conferência visual: cinco c
 - Mockup_Oraculo_Visual_Pacote_Quadrado.webp
 - Mockup_Oraculo_Visual_Oferta_Completa.webp
 
-## Próxima execução
+## Integração concluída em 16/12/2026
 
-Não regenerar artes. Extrair o ZIP na raiz do clone oficial, conferir os arquivos e integrar apenas imagens promocionais: guia na abertura, pacote quadrado na coleção, mockups individuais nos complementos e oferta completa próximo aos planos, como proposta de posicionamento a validar. Preservar HTML estático, preços, carrossel e FAQ. Não publicar PDFs integrais no repositório público. Selecionar dez páginas reais autorizadas para prévia. Testar 390, 820 e 1440 px. Links Cakto e entrega ainda pendentes. Não ativar compras sem links oficiais. Não alterar Lovable. Auditoria atual não executou testes de navegador nem publicou o site.
+As cinco capas e os sete mockups aparecem na abertura, coleção, complementos e planos. Os 22 WebP públicos em assets somam 1.861.300 bytes.
+
+Em assets/previas, contando a capa como página 1, a ordem é a seguinte.
+
+- 01 a 05 — Guia, páginas 5, 11, 19, 22 e 25.
+- 06 e 07 — Dicionário, páginas 7 e 9.
+- 08 — Meu Diário das Cartas, página 20.
+- 09 — Quando a Leitura Trava, página 4.
+- 10 — Da Tiragem à Primeira Consulta, página 4.

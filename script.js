@@ -1,41 +1,43 @@
-// Oráculo Visual: carrossel acessível e detalhes de interface.
-// Conteúdos ilustrativos: substituir por imagens reais dos PDFs quando disponíveis.
+// Posição do arquivo, contando a capa como página 1.
 const samples = [
-  {mark:"☾",title:"A primeira pergunta",text:"Como formular uma pergunta objetiva para iniciar a leitura?",label:"Guia · Perguntas"},
-  {mark:"♥",title:"Os quatro naipes",text:"Conheça as associações simbólicas de copas, ouros, paus e espadas.",label:"Guia · Fundamentos"},
-  {mark:"♠",title:"A tiragem de três cartas",text:"Observe a relação entre três posições antes de construir uma síntese.",label:"Guia · Exercício"},
-  {mark:"♦",title:"A carta no contexto",text:"O significado de cada carta se relaciona com a pergunta e com as demais cartas.",label:"Dicionário · Consulta"},
-  {mark:"♣",title:"O significado dos símbolos",text:"Um material de referência para consultar enquanto você pratica.",label:"Dicionário · Significados"},
-  {mark:"✧",title:"Conectando as ideias",text:"Aprenda a reunir os sinais numa interpretação coerente.",label:"Guia · Interpretação"},
-  {mark:"✎",title:"Registro de tiragens",text:"Anote sua pergunta, suas observações e o resultado da interpretação.",label:"Caderno · Prática"},
-  {mark:"☽",title:"Uma rotina de exercícios",text:"Reserve momentos para praticar e comparar suas anotações.",label:"Caderno · Evolução"},
-  {mark:"✦",title:"Quando surgem dúvidas",text:"Conheça caminhos para lidar com cartas aparentemente contraditórias.",label:"Bônus · Dificuldades"},
-  {mark:"✴",title:"A próxima etapa",text:"Ideias para organizar uma proposta de atendimento, conteúdo e divulgação.",label:"Bônus · Primeira consulta"}
+  "Guia · Primeiros passos",
+  "Guia · Os quatro naipes",
+  "Guia · O método V.I.S.A.",
+  "Guia · As três posições da resposta",
+  "Guia · Sua primeira tiragem",
+  "Dicionário · Índice das cartas",
+  "Dicionário · Ás de Copas",
+  "Diário · Desafio de 30 dias",
+  "Quando a Leitura Trava · Sete dificuldades",
+  "Primeira Consulta · Do vídeo à consulta"
 ];
+const preview = document.getElementById("preview");
+const toggle = document.getElementById("play-toggle");
 const track = document.getElementById("carousel-track");
 const prev = document.getElementById("carousel-prev");
 const next = document.getElementById("carousel-next");
 const status = document.getElementById("carousel-status");
 if (track && prev && next && status) {
-  samples.forEach(({mark,title,text,label}) => {
+  samples.forEach((label, index) => {
     const card = document.createElement("article");
     card.className = "gallery-card";
-    const sheet = document.createElement("div");
-    sheet.className = "gallery-sheet";
-    const eyebrow = document.createElement("small");
-    eyebrow.textContent = "ORÁCULO VISUAL";
-    const symbol = document.createElement("span");
-    symbol.className = "gallery-mark";
-    symbol.setAttribute("aria-hidden", "true");
-    symbol.textContent = mark;
-    const heading = document.createElement("h3");
-    heading.textContent = title;
-    const description = document.createElement("p");
-    description.textContent = text;
-    const labelElement = document.createElement("p");
-    labelElement.textContent = label;
-    sheet.append(eyebrow, symbol, heading, description);
-    card.append(sheet, labelElement);
+    const image = document.createElement("img");
+    image.src = "assets/previas/" + String(index + 1).padStart(2, "0") + ".webp";
+    image.loading = "lazy";
+    image.alt = "";
+    const caption = document.createElement("p");
+    caption.textContent = label;
+    const open = document.createElement("button");
+    open.type = "button";
+    open.setAttribute("aria-label", "Ampliar " + label);
+    open.addEventListener("click", () => {
+      preview.querySelector("img").src = image.src;
+      document.getElementById("preview-title").textContent = label;
+      preview.showModal();
+      preview.scrollTop = 0;
+    });
+    open.append(image);
+    card.append(open, caption);
     track.append(card);
   });
   let activeIndex = 0;
@@ -80,8 +82,16 @@ if (track && prev && next && status) {
   window.addEventListener("resize", update);
   // Sem movimento automático para quem prefere movimento reduzido.
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  let paused = false;
+  const syncMotion = () => { toggle.hidden = reducedMotion.matches; };
+  syncMotion();
+  reducedMotion.addEventListener("change", syncMotion);
+  toggle.addEventListener("click", () => {
+    paused = !paused;
+    toggle.textContent = paused ? "Retomar" : "Pausar";
+  });
   const timer = window.setInterval(() => {
-    if (reducedMotion.matches || Date.now() < pauseUntil ||
+    if (paused || preview.open || reducedMotion.matches || Date.now() < pauseUntil ||
         document.hidden || track.matches(":hover") || track.contains(document.activeElement)) return;
     const index = currentCardIndex();
     if (index < cards.length - 1) goTo(index + 1);

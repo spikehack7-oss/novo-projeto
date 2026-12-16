@@ -1,3 +1,13 @@
+# Missão 1 concluída em 16/12/2026
+
+Integramos as 22 imagens autorizadas em WebP e a ampliação das dez páginas reais. Nenhum PDF integral foi incluído.
+
+No Chrome local a 390, 820 e 1440 × 900 px, as imagens carregaram sem rolagem horizontal da página. Conferimos as âncoras, as 13 perguntas, o teclado, a décima prévia e a abertura das dez ampliações com fechamento por botão ou Escape. A pausa e a retomada responderam ao toque em 390 px. Os dois botões de compra continuam desativados.
+
+Aguardar aprovação para a Missão 2. Segundo o último levantamento, OV01 está em R$ 27,00 na Cakto e R$ 27,90 na página. OV02 está em R$ 37,90 nos dois locais. Conferir imagens, entrega, garantia e área de membros. Publicação e checkouts ficam para etapas posteriores.
+
+---
+
 # Oráculo Visual — continuidade em 15/12/2026
 
 ## Auditoria de recuperação de materiais
