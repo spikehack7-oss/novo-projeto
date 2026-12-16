@@ -1,3 +1,9 @@
+## Missão 1 · revisão do carrossel e dos materiais exclusivos
+
+A galeria desliza continuamente com cerca de nove segundos por página. As margens repetem as mesmas imagens para atravessar a emenda, mantendo dez prévias acessíveis. O avanço discreto de 3,4 segundos descrito abaixo foi substituído. Conferimos movimento, pausa, retomada, passagem da décima para a primeira, ampliação e largura da página no Chrome a 390, 820 e 1440 px.
+
+O bloco de materiais exclusivos segue a referência com imagens 4:3, selos e rodapés alinhados. A oferta real inclui um caderno e dois bônus. Não atribuímos preços avulsos ou prazos promocionais sem confirmação.
+
 ## Revisão visual da Missão 1 · 16/12/2026
 
 Abertura centralizada, prévias maiores, faixa de garantia sem prazo presumido e três passos ilustrados. No Chrome a 390, 820 e 1440 px, confirmamos avanço automático mesmo com o ponteiro sobre a galeria, pausa, retomada e largura da página. Em 1440 px verificamos também o retorno da última página à primeira. A galeria avança a cada 3,4 segundos enquanto visível e respeita movimento reduzido.

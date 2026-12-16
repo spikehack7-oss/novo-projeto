@@ -18,7 +18,13 @@ const prev = document.getElementById("carousel-prev");
 const next = document.getElementById("carousel-next");
 const status = document.getElementById("carousel-status");
 if (track && prev && next && status) {
-  samples.forEach((label, index) => {
+  // Duas margens idênticas permitem atravessar a emenda sem voltar na tela.
+  const margin = 5;
+  const count = samples.length;
+  const wrap = n => ((n % count) + count) % count;
+  for (let slot = -margin; slot < count + margin; slot++) {
+    const index = wrap(slot);
+    const label = samples[index];
     const card = document.createElement("article");
     card.className = "gallery-card";
     const image = document.createElement("img");
@@ -29,89 +35,104 @@ if (track && prev && next && status) {
     caption.textContent = label;
     const open = document.createElement("button");
     open.type = "button";
+    if (slot < 0 || slot >= count) {
+      card.setAttribute("aria-hidden", "true");
+      open.tabIndex = -1;
+    }
     open.setAttribute("aria-label", "Ampliar " + label);
     open.addEventListener("click", () => {
       preview.querySelector("img").src = image.src;
       document.getElementById("preview-title").textContent = label;
       preview.showModal();
+      sync();
       preview.scrollTop = 0;
     });
     open.append(image);
     card.append(open, caption);
     track.append(card);
-  });
-  let activeIndex = 0;
-  let pauseUntil = 0;
+  }
   const cards = [...track.children];
-  const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
-  const currentCardIndex = () => {
-    const scrollX = track.scrollLeft;
-    let bestIndex = 0;
-    let nearest = Infinity;
-    cards.forEach((card, index) => {
-      const distance = Math.abs(card.offsetLeft - cards[0].offsetLeft - scrollX);
-      if (distance < nearest) { nearest = distance; bestIndex = index; }
-    });
-    return bestIndex;
-  };
-  const update = () => {
-    activeIndex = currentCardIndex();
-    status.textContent = (activeIndex + 1) + " de " + cards.length;
-    prev.disabled = track.scrollLeft <= 3;
-    next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 3;
-  };
-  const goTo = (index, userInitiated = false) => {
-    const targetIndex = clamp(index, 0, cards.length - 1);
-    if (userInitiated) pauseUntil = Date.now() + 6000;
-    track.scrollTo({
-      left: cards[targetIndex].offsetLeft - cards[0].offsetLeft,
-      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth"
-    });
-    window.setTimeout(update, 400);
-  };
-  prev.addEventListener("click", () => goTo(currentCardIndex() - 1, true));
-  next.addEventListener("click", () => goTo(currentCardIndex() + 1, true));
-  track.addEventListener("scroll", update, {passive:true});
-  track.addEventListener("pointerdown", () => {pauseUntil = Date.now() + 6000;}, {passive:true});
-  track.addEventListener("keydown", event => {
-    if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
-      event.preventDefault();
-      goTo(currentCardIndex() + (event.key === "ArrowRight" ? 1 : -1), true);
-    }
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+  let step, frame, last, resting = 0, paused = false, visible = false;
+  let pressed = false, keyboard = false, fraction = 0, shown = -1;
+  const position = () => (track.scrollLeft + fraction) / step - margin;
+  function report() {
+    const index = wrap(Math.round(position()));
+    if (shown === index) return;
+    shown = index;
+    status.textContent = (index + 1) + " de " + count;
+  }
+  function place(page) {
+    const target = (margin + wrap(page)) * step;
+    track.scrollLeft = target;
+    fraction = target - track.scrollLeft;
+    track.style.setProperty("--fraction", -fraction + "px");
+    report();
+  }
+  function measure() {
+    const page = step ? position() : 0;
+    step = cards[1].getBoundingClientRect().left - cards[0].getBoundingClientRect().left;
+    place(page);
+  }
+  function tick(now) {
+    // Limitar o avanço evita saltos ao voltar de uma aba inativa.
+    const elapsed = Math.min(50, now - last);
+    last = now;
+    if (now >= resting) place(position() + elapsed / 9000);
+    frame = requestAnimationFrame(tick);
+  }
+  function sync() {
+    cancelAnimationFrame(frame);
+    toggle.hidden = reduced.matches;
+    if (!visible || document.hidden || reduced.matches || paused || pressed || keyboard || preview.open) return;
+    last = performance.now();
+    frame = requestAnimationFrame(tick);
+  }
+  function move(delta) {
+    resting = performance.now() + 4500;
+    const current = position();
+    if (current < 0 || current >= count) place(current);
+    const target = Math.round(wrap(current)) + delta;
+    if (reduced.matches) place(target);
+    else track.scrollTo({left:(margin + target) * step, behavior:"smooth"});
+  }
+  prev.addEventListener("click", () => move(-1));
+  next.addEventListener("click", () => move(1));
+  track.addEventListener("scroll", report, {passive:true});
+  track.addEventListener("wheel", e => {
+    if (e.deltaX) resting = performance.now() + 4500;
+  }, {passive:true});
+  track.addEventListener("pointerdown", () => { pressed = true; keyboard = false; sync(); });
+  function release() {
+    if (!pressed) return;
+    pressed = false;
+    resting = performance.now() + 3500;
+    sync();
+  }
+  window.addEventListener("pointerup", release);
+  window.addEventListener("pointercancel", release);
+  track.addEventListener("focusin", e => { keyboard = e.target.matches(":focus-visible"); sync(); });
+  track.addEventListener("focusout", () => { keyboard = false; sync(); });
+  track.addEventListener("keydown", e => {
+    if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+    e.preventDefault();
+    move(e.key === "ArrowRight" ? 1 : -1);
   });
-  window.addEventListener("resize", update);
-  // Sem movimento automático para quem prefere movimento reduzido.
-  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-  let paused = false;
-  const syncMotion = () => { toggle.hidden = reducedMotion.matches; };
-  syncMotion();
-  reducedMotion.addEventListener("change", syncMotion);
   toggle.addEventListener("click", () => {
     paused = !paused;
     toggle.textContent = paused ? "Retomar" : "Pausar";
+    resting = 0;
+    sync();
   });
-  let timer;
-  const schedule = () => {
-    clearInterval(timer);
-    if (!visible || document.hidden || reducedMotion.matches) return;
-    timer = setInterval(() => {
-      if (paused || preview.open || Date.now() < pauseUntil ||
-          track.matches(":focus-visible") || track.querySelector(":focus-visible")) return;
-      const index = currentCardIndex();
-      if (index === cards.length - 1) track.scrollTo({left:0,behavior:"instant"});
-      else goTo(index + 1);
-    }, 3400);
-  };
-  let visible = false;
+  preview.addEventListener("close", sync);
+  reduced.addEventListener("change", sync);
+  document.addEventListener("visibilitychange", sync);
+  window.addEventListener("pageshow", sync);
+  window.addEventListener("resize", measure);
+  measure();
   new IntersectionObserver(([entry]) => {
     visible = entry.isIntersecting;
-    schedule();
+    sync();
   }).observe(track);
-  document.addEventListener("visibilitychange", schedule);
-  window.addEventListener("pageshow", schedule);
-  reducedMotion.addEventListener("change", schedule);
-  preview.addEventListener("close", schedule);
-  toggle.addEventListener("click", () => { pauseUntil = 0; schedule(); });
-  update();
 }
 document.getElementById("year").textContent = String(new Date().getFullYear());
