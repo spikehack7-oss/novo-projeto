@@ -4,6 +4,8 @@ Página de vendas estática e responsiva para a coleção digital **Oráculo Vis
 
 ## Situação atual
 
+[Relatório de validação e materiais pendentes](docs/PROGRESSO_CODEX.md) · 15/12/2026. O Chrome foi testado em 390, 820 e 1440 px de largura por 900 px de altura. O CSS agora centraliza os livros na coluna disponível e permite alcançar a décima prévia em todas essas larguras.
+
 - Implementados: abertura, galeria com dez prévias ilustrativas, benefícios, método, público, coleção, três materiais adicionais, planos, informações de acesso e FAQ.
 - Preços configurados: **Essencial R$ 27,90** (2 PDFs) e **Completo R$ 37,90** (5 PDFs).
 - Pendentes: inserir as **capas e mockups originais**, substituir a galeria ilustrativa por **páginas reais**, adicionar e testar os **links oficiais do checkout Cakto**, validar garantia/entrega de acordo com a configuração real e publicar na hospedagem.
@@ -31,7 +33,7 @@ GitHub Pages: em **Settings → Pages**, escolha **Deploy from a branch**, branc
 2. Inserir prévias de páginas reais, garantindo que cada miniatura corresponda ao PDF anunciado.
 3. Obter os links oficiais de compra dos dois pacotes da Cakto e trocar os botões desabilitados por links reais com destinos separados.
 4. Confirmar garantia, acesso, suporte, política de privacidade, termos e eventuais requisitos legais na Cakto.
-5. Testar celular 390px, tablet 820px, desktop 1440px, menu, teclado, carrossel, FAQ, checkout, rastreamento e recebimento dos produtos.
+5. Após integrar as imagens, repetir os testes em celular 390px, tablet 820px, desktop 1440px, menu, teclado, carrossel, FAQ, checkout, rastreamento e recebimento dos produtos.
 6. Somente após a validação do funil, iniciar as postagens orgânicas.
 
 ## Referências de material produzido
