@@ -1,5 +1,13 @@
 # Oráculo Visual — continuidade em 15/12/2026
 
+## Auditoria de recuperação de materiais
+
+A documentação de referência foi conferida na revisão 0626c00. Os arquivos de referência, o histórico de progresso e o código da página foram preservados. A relação de itens abaixo é histórica e descreve o que estava disponível no início do trabalho.
+
+O inventário local agora identifica os cinco produtos digitais, cinco capas e sete mockups. A equipe deve consultar esse registro antes de refazer buscas. A recuperação dos materiais de estudo continua parcial. Documentos internos, anexos, imagens, prompts, gravações e dados de acesso ficam fora deste registro público.
+
+A próxima etapa é confirmar o acesso às fontes de estudo e completar as lacunas da auditoria. O desenvolvimento da página permanece pausado.
+
 ## Auditoria e ambiente
 
 A main do GitHub em 903018d foi a base. Foram revisados README.md, index.html, styles.css, script.js e os dois documentos e mapa SVG em docs/referencia/. São 11 seções e rodapé, com HTML estático, ilustrações CSS, fontes externas com alternativas locais, galeria JavaScript e FAQ nativo. Não há build. Duas pastas anteriores tinham .openai e dist sem commit e uma terceira estava em master, sem remoto configurado. Foram preservadas. O teste usou clone limpo, Chrome e Playwright já instalados.
@@ -25,6 +33,6 @@ Nas três larguras, após a correção, os livros ficaram dentro das colunas e a
 
 Arquivos alterados nesta rodada incluem styles.css, README.md e este relatório. O envio usou a conexão GitHub após o Git local aguardar autenticação. Nenhum segredo ou PDF foi incluído. Sem publicação, alteração no Lovable ou configuração de pagamentos.
 
-## Próxima tarefa
+## Próxima tarefa prevista no levantamento inicial
 
 Obter os originais e prévias para divulgação, organizar cópias em assets e integrar primeiro abertura e coleção. Revalidar as três larguras após a troca e conferir toque em aparelho físico, reprodução automática em tempo real e outros navegadores. Checkout, entrega e garantia aguardam dados oficiais.
