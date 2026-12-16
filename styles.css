@@ -33,3 +33,42 @@
 #preview form{display:flex;position:sticky;top:0;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;background:var(--paper);font-size:14px}
 #preview button{cursor:pointer;color:white;background:var(--wine);padding:9px 14px;border:0;border-radius:24px}
 #preview img{display:block;width:100%;height:auto}
+
+/* Composição da página modelo com as cores da coleção */
+.hero-grid{display:block;text-align:center;padding-block:46px}
+.hero-copy{margin:auto;max-width:900px}
+.hero h1{font-size:clamp(46px,5.2vw,74px);text-wrap:balance}
+.hero-showcase{margin:28px auto;min-height:0;width:min(100%,500px)}
+.hero-lede{max-width:680px;margin:0 auto 22px}
+.hero-pills{justify-content:center}
+.button{border-radius:32px}
+.hero .button{width:min(100%,540px);border-radius:10px;font-size:16px}
+.carousel-track{--card-width:min(49vw,526px)}
+.reassurance-section{background:var(--blue);color:var(--white);padding-block:44px}
+.reassurance-grid{max-width:840px;grid-template-columns:145px 1fr;gap:40px}
+.seal{width:138px;height:138px;transform:none;background:var(--night);color:#f6dcaa;border:5px double var(--gold);outline:2px dotted var(--gold);outline-offset:4px}
+.seal span{margin-bottom:2px}
+.seal b{font:700 10px var(--sans);letter-spacing:.25em;margin-top:7px}
+.reassurance-section h2{font-size:34px;margin-bottom:12px}
+.reassurance-section .kicker{color:#f1d59e;margin-bottom:9px;letter-spacing:.12em}
+.reassurance-section p{margin:0;color:inherit;font-size:15px}
+.access-section{padding-block:56px}
+.access-section .container{max-width:1060px}
+.access-section h2{font-size:clamp(32px,4vw,46px);margin-bottom:9px;font-weight:700}
+.access-grid{gap:22px;text-align:center;margin:34px 0}
+.access-grid article{border-radius:16px;padding:24px 18px;background:#f7f2eb}
+.access-grid svg{width:58px;stroke:var(--blue);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.access-grid h3{font:700 15px var(--sans);margin:8px 0}
+.access-grid p,.access-grid ul{font-size:14px;color:var(--ink);margin:0}
+.access-grid ul{list-style:none;padding:0;max-width:205px;width:fit-content;margin:15px auto 0;text-align:left}
+.access-grid li{position:relative;padding-left:21px;margin-bottom:7px}
+.access-grid li:before{content:"✓";position:absolute;left:0;color:var(--wine-light);font-weight:bold}
+.access-section .button{width:min(100%,380px)}
+@media(min-width:1024px){.carousel-track{--card-width:min(39vw,526px)}}
+@media(max-width:860px){.pricing-grid{grid-template-columns:1fr;max-width:540px}.access-grid{gap:12px}}
+@media(max-width:680px){
+ .carousel-track{--card-width:min(81vw,390px)}
+ .access-grid,.reassurance-grid{grid-template-columns:1fr}
+ .reassurance-grid{text-align:center;justify-items:center;gap:27px}
+ .hero-grid{padding-block:32px}
+}

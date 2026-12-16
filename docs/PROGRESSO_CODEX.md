@@ -1,3 +1,7 @@
+## Revisão visual da Missão 1 · 16/12/2026
+
+Abertura centralizada, prévias maiores, faixa de garantia sem prazo presumido e três passos ilustrados. No Chrome a 390, 820 e 1440 px, confirmamos avanço automático mesmo com o ponteiro sobre a galeria, pausa, retomada e largura da página. Em 1440 px verificamos também o retorno da última página à primeira. A galeria avança a cada 3,4 segundos enquanto visível e respeita movimento reduzido.
+
 # Missão 1 concluída em 16/12/2026
 
 Integramos as 22 imagens autorizadas em WebP e a ampliação das dez páginas reais. Nenhum PDF integral foi incluído.

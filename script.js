@@ -41,7 +41,7 @@ if (track && prev && next && status) {
     track.append(card);
   });
   let activeIndex = 0;
-  let pauseUntil = Date.now() + 5000;
+  let pauseUntil = 0;
   const cards = [...track.children];
   const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
   const currentCardIndex = () => {
@@ -62,7 +62,7 @@ if (track && prev && next && status) {
   };
   const goTo = (index, userInitiated = false) => {
     const targetIndex = clamp(index, 0, cards.length - 1);
-    if (userInitiated) pauseUntil = Date.now() + 14000;
+    if (userInitiated) pauseUntil = Date.now() + 6000;
     track.scrollTo({
       left: cards[targetIndex].offsetLeft - cards[0].offsetLeft,
       behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth"
@@ -72,7 +72,7 @@ if (track && prev && next && status) {
   prev.addEventListener("click", () => goTo(currentCardIndex() - 1, true));
   next.addEventListener("click", () => goTo(currentCardIndex() + 1, true));
   track.addEventListener("scroll", update, {passive:true});
-  track.addEventListener("pointerdown", () => {pauseUntil = Date.now() + 14000;}, {passive:true});
+  track.addEventListener("pointerdown", () => {pauseUntil = Date.now() + 6000;}, {passive:true});
   track.addEventListener("keydown", event => {
     if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
       event.preventDefault();
@@ -90,14 +90,28 @@ if (track && prev && next && status) {
     paused = !paused;
     toggle.textContent = paused ? "Retomar" : "Pausar";
   });
-  const timer = window.setInterval(() => {
-    if (paused || preview.open || reducedMotion.matches || Date.now() < pauseUntil ||
-        document.hidden || track.matches(":hover") || track.contains(document.activeElement)) return;
-    const index = currentCardIndex();
-    if (index < cards.length - 1) goTo(index + 1);
-    else goTo(0);
-  }, 5000);
-  window.addEventListener("pagehide", () => window.clearInterval(timer), {once:true});
+  let timer;
+  const schedule = () => {
+    clearInterval(timer);
+    if (!visible || document.hidden || reducedMotion.matches) return;
+    timer = setInterval(() => {
+      if (paused || preview.open || Date.now() < pauseUntil ||
+          track.matches(":focus-visible") || track.querySelector(":focus-visible")) return;
+      const index = currentCardIndex();
+      if (index === cards.length - 1) track.scrollTo({left:0,behavior:"instant"});
+      else goTo(index + 1);
+    }, 3400);
+  };
+  let visible = false;
+  new IntersectionObserver(([entry]) => {
+    visible = entry.isIntersecting;
+    schedule();
+  }).observe(track);
+  document.addEventListener("visibilitychange", schedule);
+  window.addEventListener("pageshow", schedule);
+  reducedMotion.addEventListener("change", schedule);
+  preview.addEventListener("close", schedule);
+  toggle.addEventListener("click", () => { pauseUntil = 0; schedule(); });
   update();
 }
 document.getElementById("year").textContent = String(new Date().getFullYear());
