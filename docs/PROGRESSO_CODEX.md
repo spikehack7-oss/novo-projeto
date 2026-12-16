@@ -1,3 +1,11 @@
+## Missão 4 · 16/12/2026
+
+A [página revisada](https://ooraculovisual.halesesame8.chatgpt.site/) substitui a versão anterior na raiz. O endereço /colecao/ continua disponível. Os dois botões usam os links principais confirmados no painel da Cakto. Os checkouts exibiram Guia e Dicionário Visual por R$ 27,90 e Coleção Completa por R$ 37,90. Não foi realizada compra.
+
+Aguardar aprovação para a Missão 5, que avaliará o rastreamento e o UTM Pro.
+
+---
+
 ## Missão 3 · 16/12/2026
 
 [Versão pública para avaliação](https://ooraculovisual.halesesame8.chatgpt.site/colecao/) publicada no Sites, versão 3. O Chrome confirmou título, imagem de abertura, galeria e os dois preços. A pasta colecao contém a página estática e os 22 WebP autorizados. A versão anterior continua na raiz com seus links de compra preexistentes. O Lovable permanece intacto.

@@ -4,7 +4,7 @@ Página de vendas estática e responsiva para a coleção digital **Oráculo Vis
 
 ## Missão 1 concluída em 16/12/2026
 
-A página usa cinco capas, sete mockups e dez prévias reais em WebP. Consulte o [inventário](docs/INVENTARIO_ARTES.md) e os [testes](docs/PROGRESSO_CODEX.md). As compras ficam desativadas até a integração dos checkouts oficiais.
+A página usa cinco capas, sete mockups e dez prévias reais em WebP. Consulte o [inventário](docs/INVENTARIO_ARTES.md) e os [testes](docs/PROGRESSO_CODEX.md). [Página de vendas](https://ooraculovisual.halesesame8.chatgpt.site/) com os dois checkouts oficiais da Cakto.
 
 ## Arquivos
 
@@ -19,10 +19,6 @@ Abra `index.html` em um navegador ou use um servidor estático local. O site nã
 
 ## Publicação
 
-GitHub Pages: em **Settings → Pages**, escolha **Deploy from a branch**, branch `main`, pasta `/ (root)`. Isso gera um endereço gratuito quando a publicação for concluída. Alternativa: conectar o repositório à Cloudflare Pages; framework **None** e diretório de saída `/` (site estático). Nenhuma dessas configurações foi executada automaticamente.
+O Sites hospeda a página na raiz e em [colecao](https://ooraculovisual.halesesame8.chatgpt.site/colecao/). Manter os dois endereços sincronizados ao publicar revisões.
 
-## Checklist antes das vendas
-
-1. Conferir os produtos, preços, imagens, entrega, garantia e área de membros na Cakto.
-2. Publicar a página e integrar os dois checkouts oficiais.
-3. Validar rastreamento e jornada da cliente antes da divulgação.
+A validação do rastreamento e da jornada da cliente precede a divulgação.
