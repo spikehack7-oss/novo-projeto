@@ -8,7 +8,7 @@ Registro de estudo em 15/12/2026. Índice consultado; conteúdo integral das aul
 | 2 | Mineração e seleção | Índice consultado |
 | 3 | Modelagem por adjacência | Índice consultado |
 | 4 | Criação do produto | Índice consultado |
-| 5 | Página de vendas e checkout | Aula 1: dois prompts de copy analisados por imagem; demais materiais pendentes |
+| 5 | Página de vendas e checkout | Aula 1: prompts e fluxo operacional analisados por imagens; aulas 2 e 3 pendentes |
 | 6 | Criativos | Orientação geral consultada |
 | 7 | Facebook Ads | Índice consultado |
 | 8 | Rastreamento e publicação | Índice consultado |
@@ -30,3 +30,7 @@ Consultar este índice antes de iniciar novas tarefas. Não considerar módulos 
 5. Aplicação ao projeto: GitHub é a fonte oficial; Lovable apenas preview. Preservar identidade, carrosséis, funcionalidades e preços definidos. Validar checkout Cakto separadamente.
 
 Fonte de estudo: captura da aula 1 do módulo 5, recebida em 15/12/2026. Registro de aplicação própria, não transcrição dos prompts privados. Mockups e checkout ainda não estudados nesta aula.
+
+### Critérios de aceite e sequência de execução
+
+Complemento a partir de três capturas do mapa da aula 1. Para o nosso projeto, usar o modelo Lovable já identificado como referência, sem editar o original nem reconstruir desnecessariamente a página. Antes de implementar, conferir a copy aprovada quanto a nome, promessa, problema, solução, conteúdo, benefícios, planos, preços, bônus, garantia real, FAQ e CTAs. Não inventar condições comerciais. Verificar ausência de referências ao produto anterior e não inserir texto em áreas originalmente sem texto. Após implementação, comparar com a copy aprovada e testar leitura em desktop e celular. Só então avançar para mockups e imagens; configurar e testar os links Cakto na etapa seguinte. Cada etapa deve ter evidência de conclusão antes de avançar. Não marcar nenhuma implementação como concluída apenas por ter estudado a aula. A adaptação GitHub como fonte oficial e Lovable como preview substitui o fluxo de edição direta do modelo apresentado no curso.
