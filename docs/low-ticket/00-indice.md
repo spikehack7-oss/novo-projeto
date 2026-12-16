@@ -4,7 +4,7 @@ Registro de estudo em 15/12/2026. Índice consultado; conteúdo integral das aul
 
 | Etapa | Tema | Estado |
 |---|---|---|
-| 1 | Concepção de oferta | Mapa mental e exercício Router CNC identificados; conteúdo pendente |
+| 1 | Concepção de oferta | Aula 1: fundamentos analisados por capturas; blocos pequenos e exercício pendentes; demais aulas pendentes |
 | 2 | Mineração e seleção | Índice consultado |
 | 3 | Modelagem por adjacência | Índice consultado |
 | 4 | Criação do produto | Índice consultado |
@@ -54,3 +54,7 @@ O curso admite plataformas alternativas à Hotmart. Para Oráculo Visual, aplica
 ## Estado do estudo do módulo 5
 
 As três aulas foram analisadas a partir das capturas fornecidas: copy, mockups e checkout. Estudo documental concluído para os materiais recebidos; não equivale à conclusão operacional do site, checkout ou entrega. Work e Codex devem auditar o estado real e executar apenas pendências, com evidências de aceite por etapa.
+
+## Módulo 1 — Aula 1: concepção de oferta
+
+Distinguir concepção (decisão estratégica), produto (entrega utilizável) e oferta (apresentação comercial). Antes de produzir, definir persona, situação, dor, desejo, pensamento interno, resultado pretendido, mecanismo e formato. Avaliar se a solução responde a uma situação reconhecível. Na entrega, conferir conteúdo, estrutura, visual, experiência, acesso e qualidade. Na oferta, alinhar nome, promessa responsável, benefícios, complementos, preço, condições, garantia real, prova e CTA. Modelar pela lógica da necessidade e solução, não pela clonagem superficial ou aumento indiscriminado de bônus. Copy e tráfego não corrigem uma base inadequada. Aplicação proposta ao Oráculo Visual: iniciantes com dificuldade de interpretar e combinar cartas, buscando autonomia; método visual e prático com 52 cartas comuns; materiais e planos já definidos. Validar essas hipóteses com público e evidências antes de tratá-las como fatos. Fonte: cinco capturas da aula 1; primeira e terceira com texto pequeno insuficientemente legível, fundamentos extraídos das demais. Exercício Router CNC ainda pendente. Não reproduzir materiais privados.
