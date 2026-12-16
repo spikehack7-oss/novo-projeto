@@ -1,3 +1,14 @@
+## Missão 2 · Cakto · 16/12/2026
+
+Os dois produtos estão ativos, com pagamento único, garantia de sete dias e entrega pelo Cakto Members V3.
+
+- OV01 — Guia + Dicionário. Preço corrigido de R$ 27,00 para R$ 27,90. Imagem do Guia cadastrada. A prévia da biblioteca contém o Guia e o Dicionário.
+- OV02 — Coleção Completa. Preço mantido em R$ 37,90. Imagem do pacote cadastrada. A biblioteca inclui também o Diário e os dois bônus.
+
+Conferimos os nomes dos PDFs vinculados no leitor e o carregamento das duas imagens na lista de produtos. Nenhuma compra foi realizada. A liberação após pagamento ainda depende da validação da jornada. Aguardar aprovação para a Missão 3.
+
+---
+
 ## Missão 1 · revisão do carrossel e dos materiais exclusivos
 
 A galeria desliza continuamente com cerca de nove segundos por página. As margens repetem as mesmas imagens para atravessar a emenda, mantendo dez prévias acessíveis. O avanço discreto de 3,4 segundos descrito abaixo foi substituído. Conferimos movimento, pausa, retomada, passagem da décima para a primeira, ampliação e largura da página no Chrome a 390, 820 e 1440 px.
