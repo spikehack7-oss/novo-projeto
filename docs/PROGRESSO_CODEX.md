@@ -1,3 +1,11 @@
+## Missão 3 · 16/12/2026
+
+[Versão pública para avaliação](https://ooraculovisual.halesesame8.chatgpt.site/colecao/) publicada no Sites, versão 3. O Chrome confirmou título, imagem de abertura, galeria e os dois preços. A pasta colecao contém a página estática e os 22 WebP autorizados. A versão anterior continua na raiz com seus links de compra preexistentes. O Lovable permanece intacto.
+
+Aguardar aprovação da Missão 4 antes de integrar os checkouts oficiais à página revisada. Confirmar o endereço definitivo antes de substituir a página anterior.
+
+---
+
 ## Missão 2 · Cakto · 16/12/2026
 
 Os dois produtos estão ativos, com pagamento único, garantia de sete dias e entrega pelo Cakto Members V3.
