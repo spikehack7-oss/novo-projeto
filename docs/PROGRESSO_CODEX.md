@@ -1,3 +1,14 @@
+## Meta · checkpoint parcial · 17/12/2026
+
+Branch main, base a68bb7b. Commit “Sincroniza consentimento e PageView da versão 6 publicada”. Arquivos index.html, styles.css, script.js e este registro.
+
+- Método do curso — conferir portfólio, conta, permissões e fonte de dados antes de anunciar. Validar atribuição e compra aprovada antes de investir.
+- Oráculo Visual — Pixel criado no portfólio da página e cadastrado no navegador nos dois produtos. Pix e boleto sem contagem na geração. UTMs preservadas. O site solicita consentimento antes do PageView e deixa início de checkout e compra para a Cakto.
+- Evidência anterior — escolha e revogação verificadas localmente. Na página publicada, script e configuração carregaram após o aceite. Recebimento pela Meta ainda sem confirmação.
+- Próximo passo — conferir conta de anúncios no portfólio e acesso ao conjunto de dados. Pendem moeda, fuso, pagamento, API de Conversões nos dois produtos, ViewContent, TikTok e integração de gastos. Validar em conjunto eventos, deduplicação, compra autorizada e acesso da cliente. Sem campanha ou compra realizada.
+
+---
+
 ## Missão 5 · 16/12/2026
 
 O painel Analytics → UTM Pro está incluído na conta. Os dois produtos têm a página principal cadastrada em Links. Não há pixels da Meta ou TikTok cadastrados nem integração de gastos do Meta Ads nesta verificação.

@@ -153,3 +153,57 @@ if (track && prev && next && status) {
   }).observe(track);
 }
 document.getElementById("year").textContent = String(new Date().getFullYear());
+
+// Pixel da Meta apenas após autorização nesta página. O checkout é medido pela Cakto.
+(() => {
+  const id = "2659990764463088";
+  const key = "ov-meta-consent-v1";
+  const panel = document.getElementById("meta-choice");
+  const settings = document.getElementById("meta-settings");
+  const accept = document.getElementById("meta-yes");
+  const decline = document.getElementById("meta-no");
+  let initialized = false;
+  let preference;
+  try { preference = localStorage.getItem(key); } catch {}
+  function activate() {
+    if (initialized) {
+      window.fbq("consent", "grant");
+      return;
+    }
+    const queue = function() {
+      if (queue.callMethod) queue.callMethod.apply(queue, arguments);
+      else queue.queue.push(arguments);
+    };
+    queue.push = queue;
+    queue.loaded = true;
+    queue.version = "2.0";
+    queue.queue = [];
+    window.fbq = window._fbq = queue;
+    initialized = true;
+    queue("set", "autoConfig", false, id);
+    queue("init", id);
+    queue("track", "PageView");
+    const script = document.createElement("script");
+    script.async = true;
+    script.src = "https://connect.facebook.net/en_US/fbevents.js";
+    document.head.append(script);
+  }
+  function choose(value) {
+    preference = value;
+    try { localStorage.setItem(key, value); } catch {}
+    if (value === "yes") activate();
+    else if (initialized) window.fbq("consent", "revoke");
+    panel.hidden = true;
+    if (settings.getAttribute("aria-expanded") === "true") settings.focus();
+    settings.setAttribute("aria-expanded", "false");
+  }
+  settings.addEventListener("click", () => {
+    panel.hidden = false;
+    settings.setAttribute("aria-expanded", "true");
+    (preference === "yes" ? decline : accept).focus({preventScroll:true});
+  });
+  accept.addEventListener("click", () => choose("yes"));
+  decline.addEventListener("click", () => choose("no"));
+  if (preference === "yes") activate();
+  else if (preference !== "no") panel.hidden = false;
+})();
