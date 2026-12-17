@@ -164,10 +164,27 @@ document.getElementById("year").textContent = String(new Date().getFullYear());
   const decline = document.getElementById("meta-no");
   let initialized = false;
   let preference;
+  let viewed = false;
+  let observer;
+  function watchPlans() {
+    if (viewed || observer || !window.IntersectionObserver) return;
+    const plans = document.querySelectorAll("#planos .plan h3");
+    if (!plans.length) return;
+    observer = new IntersectionObserver((entries, current) => {
+      if (current !== observer || viewed || preference !== "yes") return;
+      if (!entries.some(entry => entry.isIntersecting && entry.intersectionRatio >= 0.5)) return;
+      viewed = true;
+      current.disconnect();
+      observer = null;
+      window.fbq("track", "ViewContent", { content_name: "Pacotes do Oráculo Visual" });
+    }, { threshold: 0.5 });
+    plans.forEach(plan => observer.observe(plan));
+  }
   try { preference = localStorage.getItem(key); } catch {}
   function activate() {
     if (initialized) {
       window.fbq("consent", "grant");
+      watchPlans();
       return;
     }
     const queue = function() {
@@ -187,12 +204,17 @@ document.getElementById("year").textContent = String(new Date().getFullYear());
     script.async = true;
     script.src = "https://connect.facebook.net/en_US/fbevents.js";
     document.head.append(script);
+    watchPlans();
   }
   function choose(value) {
     preference = value;
     try { localStorage.setItem(key, value); } catch {}
     if (value === "yes") activate();
-    else if (initialized) window.fbq("consent", "revoke");
+    else if (initialized) {
+      if (observer) observer.disconnect();
+      observer = null;
+      window.fbq("consent", "revoke");
+    }
     panel.hidden = true;
     if (settings.getAttribute("aria-expanded") === "true") settings.focus();
     settings.setAttribute("aria-expanded", "false");

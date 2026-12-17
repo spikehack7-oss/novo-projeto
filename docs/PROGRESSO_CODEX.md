@@ -1,3 +1,13 @@
+## Meta · 17/12/2026 · ViewContent dos pacotes
+
+Sites v7 publicada na raiz e em /colecao/. Registro em main sobre e10336a. Alterações em script.js e neste documento.
+
+- A conta de anúncios foi vinculada ao Pixel. Nos dois produtos a Cakto confirmou token verificado e navegador + servidor. Eventos de teste anteriores mostraram PageView e InitiateCheckout pelo navegador nas duas ofertas (BRL 27,90 e 37,90). Esses testes ainda não comprovam Purchase, deduplicação ou entrega pelo servidor.
+- Após consentimento, ViewContent mede uma exposição aos pacotes por carregamento quando pelo menos metade de um dos títulos fica visível. Sem preço ou produto escolhido presumido. Checkout e compra permanecem com a Cakto.
+- Sintaxe e seis simulações locais nas duas rotas passaram, incluindo revogação e exposições repetidas. Confirmar recebimento de ViewContent na Meta. Próxima etapa prevista: Pixel do TikTok. Condições comerciais preservadas.
+
+---
+
 ## Meta · checkpoint parcial · 17/12/2026
 
 Branch main, base a68bb7b. Commit “Sincroniza consentimento e PageView da versão 6 publicada”. Arquivos index.html, styles.css, script.js e este registro.
